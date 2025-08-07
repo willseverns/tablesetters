@@ -1,0 +1,1251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>Tablesetters - Faith-Driven Entrepreneurs Building Community | Kansas City</title>
+    <meta name="description" content="Join Tablesetters - where Christian entrepreneurs gather monthly for authentic community, business growth, and fellowship. No barriers, just brotherhood. Starting at the cost of coffee.">
+    <meta name="keywords" content="Christian entrepreneurs, faith-driven business, Kansas City, entrepreneur community, business networking, Christian business owners">
+    <meta name="author" content="Will Severns, Brad Ellis">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://tablesetters.us">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://tablesetters.us">
+    <meta property="og:title" content="Tablesetters - Faith-Driven Entrepreneurs Building Community">
+    <meta property="og:description" content="Where Christian entrepreneurs gather monthly for authentic community, business growth, and fellowship. No barriers, just brotherhood.">
+    <meta property="og:image" content="https://tablesetters.us/images/tablesetters-hero.jpg">
+    <meta property="og:site_name" content="Tablesetters">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://tablesetters.us">
+    <meta property="twitter:title" content="Tablesetters - Faith-Driven Entrepreneurs Building Community">
+    <meta property="twitter:description" content="Where Christian entrepreneurs gather monthly for authentic community, business growth, and fellowship. No barriers, just brotherhood.">
+    <meta property="twitter:image" content="https://tablesetters.us/images/tablesetters-hero.jpg">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Tablesetters",
+        "url": "https://tablesetters.us",
+        "logo": "https://tablesetters.us/images/tablesetters-logo.png",
+        "description": "Faith-driven entrepreneur community building authentic brotherhood without financial barriers",
+        "foundingDate": "2023",
+        "foundingLocation": {
+            "@type": "Place",
+            "name": "Kansas City, MO"
+        },
+        "founder": [
+            {
+                "@type": "Person",
+                "name": "Will Severns"
+            },
+            {
+                "@type": "Person", 
+                "name": "Brad Ellis"
+            }
+        ],
+        "sameAs": [
+            "https://podcasts.apple.com/us/podcast/tablesetters/id1828774065",
+            "https://www.linkedin.com/in/will-severns-59a97268/",
+            "https://shareyourstory.com"
+        ]
+    }
+    </script>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-green: #607443;
+            --dark-brown: #3F1E08;
+            --cream: #EEE7D7;
+            --orange: #E97A2B;
+            --gold: #EBC256;
+            --text-primary: #2C3E3A;
+            --text-secondary: #5A6B5A;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+            line-height: 1.6;
+            color: var(--text-primary);
+            overflow-x: hidden;
+            background-color: var(--cream);
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Typography */
+        h1, h2, h3 {
+            font-family: Georgia, 'Times New Roman', serif;
+            font-weight: 600;
+        }
+
+        h1 {
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            line-height: 1.1;
+        }
+
+        h2 {
+            font-size: clamp(2rem, 4vw, 3rem);
+            line-height: 1.2;
+        }
+
+        h3 {
+            font-size: 1.25rem;
+            line-height: 1.3;
+        }
+
+        p {
+            font-size: 1rem;
+            line-height: 1.6;
+            font-weight: 400;
+        }
+
+        /* Navbar */
+        .navbar {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(238, 231, 215, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            padding: 12px 0;
+            border-bottom: 1px solid rgba(96, 116, 67, 0.15);
+            transition: all 0.3s ease;
+        }
+
+        .nav-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo-text {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: var(--primary-green);
+            font-family: Georgia, serif;
+            letter-spacing: 1px;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 24px;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: var(--text-primary);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.9rem;
+            letter-spacing: 0.3px;
+            transition: all 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: var(--orange);
+        }
+
+        .cta-nav {
+            background: var(--orange);
+            color: white !important;
+            padding: 8px 20px;
+            border-radius: 24px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .cta-nav:hover {
+            background: var(--primary-green);
+            transform: translateY(-1px);
+        }
+
+        /* Mobile menu */
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            color: var(--primary-green);
+            cursor: pointer;
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+            
+            .mobile-menu-btn {
+                display: block;
+            }
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            background: linear-gradient(135deg, var(--cream) 0%, #f5f2e8 100%);
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+            padding-top: 80px;
+        }
+
+        .hero-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+            z-index: 2;
+        }
+
+        .hero-text h1 {
+            color: var(--primary-green);
+            margin-bottom: 0.75rem;
+        }
+
+        .hero-tagline {
+            font-family: Georgia, serif;
+            font-size: 1.5rem;
+            color: var(--orange);
+            font-style: italic;
+            margin-bottom: 1.5rem;
+            font-weight: 400;
+        }
+
+        .hero-description {
+            font-size: 1.1rem;
+            color: var(--text-secondary);
+            margin-bottom: 2.5rem;
+            line-height: 1.6;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 14px 28px;
+            text-decoration: none;
+            border-radius: 32px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+            letter-spacing: 0.3px;
+            border: 2px solid transparent;
+            display: inline-block;
+            cursor: pointer;
+        }
+
+        .btn-primary {
+            background: var(--orange);
+            color: white;
+            border-color: var(--orange);
+        }
+
+        .btn-primary:hover {
+            background: var(--primary-green);
+            border-color: var(--primary-green);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(96, 116, 67, 0.25);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--primary-green);
+            border-color: var(--primary-green);
+        }
+
+        .btn-secondary:hover {
+            background: var(--primary-green);
+            color: white;
+            transform: translateY(-2px);
+        }
+
+        .hero-visual {
+            text-align: center;
+            position: relative;
+        }
+
+        .hero-image {
+            width: 100%;
+            max-width: 480px;
+            height: 360px;
+            border-radius: 16px;
+            overflow: hidden;
+            position: relative;
+            box-shadow: 0 12px 32px rgba(96, 116, 67, 0.2);
+            background: var(--primary-green);
+            object-fit: cover;
+        }
+
+        /* Founder Images */
+        .founder-image {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin: 0 auto 1.5rem;
+            border: 4px solid var(--orange);
+        }
+
+        /* Section Styling */
+        .section {
+            padding: 80px 0;
+            position: relative;
+        }
+
+        .section h2 {
+            text-align: center;
+            margin-bottom: 1.5rem;
+            color: var(--primary-green);
+        }
+
+        .section-subtitle {
+            font-size: 1.1rem;
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 3rem;
+            color: var(--text-secondary);
+            font-style: italic;
+        }
+
+        /* About Section */
+        .about {
+            background: white;
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 48px;
+            align-items: center;
+        }
+
+        .about-text {
+            font-size: 1rem;
+            line-height: 1.7;
+        }
+
+        .about-text p {
+            margin-bottom: 1.25rem;
+        }
+
+        .about-stats {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 24px;
+            margin-top: 2.5rem;
+        }
+
+        .stat-item {
+            text-align: center;
+            padding: 24px;
+            background: var(--cream);
+            border-radius: 12px;
+            border: 1px solid rgba(96, 116, 67, 0.15);
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--orange);
+            display: block;
+        }
+
+        .stat-label {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+            font-weight: 600;
+            letter-spacing: 0.5px;
+        }
+
+        /* How It Works */
+        .how-it-works {
+            background: var(--primary-green);
+            color: white;
+        }
+
+        .how-it-works h2 {
+            color: white;
+        }
+
+        .timeline {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 32px;
+            margin-top: 3rem;
+        }
+
+        .timeline-item {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 32px;
+            border-radius: 16px;
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .timeline-item:hover {
+            transform: translateY(-8px);
+            background: rgba(255, 255, 255, 0.15);
+        }
+
+        .timeline-icon {
+            width: 64px;
+            height: 64px;
+            margin: 0 auto 1.5rem;
+            background: var(--orange);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+        }
+
+        .timeline-title {
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: var(--gold);
+        }
+
+        .timeline-desc {
+            font-size: 0.95rem;
+            line-height: 1.6;
+            opacity: 0.9;
+        }
+
+        /* Investment Section */
+        .investment {
+            background: linear-gradient(135deg, var(--cream) 0%, white 100%);
+        }
+
+        .investment-content {
+            max-width: 700px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .price-highlight {
+            background: var(--orange);
+            color: white;
+            padding: 48px;
+            border-radius: 24px;
+            margin: 2.5rem 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .price-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .price-main {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 0.75rem;
+            font-family: Georgia, serif;
+        }
+
+        .price-subtitle {
+            font-size: 1.25rem;
+            opacity: 0.95;
+            font-style: italic;
+        }
+
+        /* Founders Section */
+        .founders {
+            background: var(--dark-brown);
+            color: var(--cream);
+        }
+
+        .founders h2 {
+            color: var(--cream);
+        }
+
+        .founders-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 40px;
+            margin-top: 3rem;
+        }
+
+        .founder-card {
+            text-align: center;
+            padding: 32px;
+            background: rgba(238, 231, 215, 0.1);
+            border-radius: 16px;
+            border: 1px solid var(--orange);
+        }
+
+        .founder-name {
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: var(--gold);
+            margin-bottom: 0.75rem;
+        }
+
+        .founder-title {
+            font-size: 1rem;
+            color: var(--orange);
+            margin-bottom: 1.25rem;
+            font-style: italic;
+        }
+
+        .founder-bio {
+            font-size: 0.95rem;
+            line-height: 1.6;
+            opacity: 0.9;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            background: linear-gradient(135deg, var(--orange), var(--gold));
+            color: white;
+            text-align: center;
+        }
+
+        .cta-section h2 {
+            color: white;
+            margin-bottom: 0.75rem;
+        }
+
+        .cta-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 24px;
+            flex-wrap: wrap;
+            margin-top: 2.5rem;
+        }
+
+        .btn-cta {
+            background: white;
+            color: var(--text-primary);
+            padding: 16px 32px;
+            font-size: 1rem;
+            border-radius: 32px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            letter-spacing: 0.3px;
+            cursor: pointer;
+        }
+
+        .btn-cta:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 28px rgba(0,0,0,0.15);
+        }
+
+        /* Forms */
+        .form-section {
+            background: white;
+            padding: 60px 0;
+        }
+
+        .form-container {
+            max-width: 540px;
+            margin: 0 auto;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 6px;
+            font-weight: 600;
+            color: var(--text-primary);
+            font-size: 0.9rem;
+        }
+
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 12px 16px;
+            border: 2px solid rgba(96, 116, 67, 0.2);
+            border-radius: 8px;
+            font-size: 0.9rem;
+            background: var(--cream);
+            color: var(--text-primary);
+            transition: border-color 0.3s ease;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: var(--orange);
+            box-shadow: 0 0 0 3px rgba(233, 122, 43, 0.1);
+        }
+
+        .submit-btn {
+            background: var(--orange);
+            color: white;
+            padding: 14px 32px;
+            border: none;
+            border-radius: 32px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            letter-spacing: 0.3px;
+            width: 100%;
+        }
+
+        .submit-btn:hover {
+            background: var(--primary-green);
+            transform: translateY(-1px);
+        }
+
+        /* Footer */
+        .footer {
+            background: var(--dark-brown);
+            color: var(--cream);
+            padding: 48px 0 24px;
+            text-align: center;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 32px;
+            margin-bottom: 32px;
+        }
+
+        .footer-section h3 {
+            font-size: 1.1rem;
+            color: var(--gold);
+            margin-bottom: 0.75rem;
+        }
+
+        .footer-section p,
+        .footer-section a {
+            color: var(--cream);
+            text-decoration: none;
+            opacity: 0.9;
+            line-height: 1.6;
+            font-size: 0.9rem;
+        }
+
+        .footer-section a:hover {
+            color: var(--orange);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(238, 231, 215, 0.2);
+            padding-top: 24px;
+            opacity: 0.7;
+            font-size: 0.85rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+                gap: 40px;
+            }
+            
+            .about-content {
+                grid-template-columns: 1fr;
+            }
+            
+            .hero-buttons {
+                justify-content: center;
+            }
+            
+            .cta-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .timeline {
+                grid-template-columns: 1fr;
+            }
+
+            .section {
+                padding: 60px 0;
+            }
+        }
+
+        /* Animations */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: all 0.8s ease;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Hidden Forms */
+        .form-modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.8);
+            z-index: 2000;
+            overflow-y: auto;
+        }
+
+        .form-modal.active {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .modal-content {
+            background: white;
+            padding: 32px;
+            border-radius: 16px;
+            max-width: 540px;
+            width: 100%;
+            position: relative;
+            max-height: 90vh;
+            overflow-y: auto;
+        }
+
+        .close-modal {
+            position: absolute;
+            top: 16px;
+            right: 24px;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: var(--text-secondary);
+            line-height: 1;
+        }
+
+        .modal-title {
+            font-size: 2rem;
+            color: var(--primary-green);
+            margin-bottom: 1.5rem;
+            text-align: center;
+            padding-right: 32px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Netlify form detection -->
+    <form name="join" netlify netlify-honeypot="bot-field" hidden>
+        <input type="text" name="name" />
+        <input type="email" name="email" />
+        <input type="tel" name="phone" />
+        <input type="text" name="business" />
+        <input type="text" name="industry" />
+        <select name="stage">
+            <option value="startup">Startup</option>
+        </select>
+        <textarea name="faith"></textarea>
+        <textarea name="why"></textarea>
+        <select name="referral">
+            <option value="member">Member</option>
+        </select>
+    </form>
+
+    <form name="start" netlify netlify-honeypot="bot-field" hidden>
+        <input type="text" name="name" />
+        <input type="email" name="email" />
+        <input type="tel" name="phone" />
+        <input type="text" name="city" />
+        <input type="text" name="business" />
+        <textarea name="experience"></textarea>
+        <textarea name="vision"></textarea>
+        <select name="timeline">
+            <option value="immediate">Immediate</option>
+        </select>
+        <textarea name="network"></textarea>
+    </form>
+
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo-container">
+                    <div class="logo-text">TABLESETTERS</div>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#how-it-works">How It Works</a></li>
+                    <li><a href="#founders">Founders</a></li>
+                    <li><a href="#" onclick="openModal('joinModal')" class="cta-nav">Join/Start</a></li>
+                </ul>
+                <button class="mobile-menu-btn" onclick="toggleMobileMenu()">☰</button>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>TABLESETTERS</h1>
+                    <div class="hero-tagline">A Table and a Fire</div>
+                    <p class="hero-description">
+                        Where faith-driven entrepreneurs gather to pursue their calling, build authentic community, and support each other in business and life—without the financial barriers that keep too many great men on the sidelines.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#" onclick="openModal('joinModal')" class="btn btn-primary">Join Kansas City</a>
+                        <a href="#" onclick="openModal('startModal')" class="btn btn-secondary">Start Your City</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <!-- Note: Replace this src with your actual uploaded image path -->
+                    <img src="images/table-meeting.jpg" alt="Tablesetters meeting around a coffee shop table" class="hero-image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="fade-in">
+                <h2>Breaking Down Barriers</h2>
+                <p class="section-subtitle">Great resources exist for Christian entrepreneurs, but they often cost hundreds or thousands when you're bootstrapping your mission.</p>
+                
+                <div class="about-content">
+                    <div class="about-text">
+                        <p><strong>We've been there.</strong> Part of C12, Praxis, Faith Driven Entrepreneur—all excellent organizations. But we noticed something: guys just starting out or trying to stay lean shouldn't have to choose between community and keeping overhead low.</p>
+                        
+                        <p><strong>That's why Tablesetters exists.</strong> We meet monthly for 90 minutes, host fire nights for fellowship, gather families twice a year, and build the kind of brotherhood that helps men thrive in business and life.</p>
+                        
+                        <p><strong>The only requirement?</strong> You own a legal entity and you're committed to being a man of character—spouse, father, friend, and active community member.</p>
+                    </div>
+                    
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">15-20</span>
+                            <span class="stat-label">Active Members</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">2+</span>
+                            <span class="stat-label">Years Strong</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">$0*</span>
+                            <span class="stat-label">Monthly Cost</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">∞</span>
+                            <span class="stat-label">Value Created</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section how-it-works" id="how-it-works">
+        <div class="container">
+            <div class="fade-in">
+                <h2>How Tablesetters Works</h2>
+                <p class="section-subtitle">A proven rhythm that builds authentic community while supporting business growth</p>
+                
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-icon">🔥</div>
+                        <h3 class="timeline-title">Monthly Fire Nights</h3>
+                        <p class="timeline-desc">Second Thursday of each month - Open to any man in the community for fellowship around a fire. This is where relationships begin.</p>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-icon">📋</div>
+                        <h3 class="timeline-title">Monthly Tablesetters</h3>
+                        <p class="timeline-desc">Last Thursday of each month - 90 minutes for business owners to share challenges, celebrate wins, and get strategic input from peers.</p>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-icon">👪</div>
+                        <h3 class="timeline-title">Family Gatherings</h3>
+                        <p class="timeline-desc">Spring picnic and fall festival - Because successful men build strong families and communities together.</p>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-icon">⛰️</div>
+                        <h3 class="timeline-title">Annual Retreat</h3>
+                        <p class="timeline-desc">Full-day intensive for deeper strategic planning, vision casting, and brotherhood building.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section investment">
+        <div class="container">
+            <div class="fade-in">
+                <h2>What's The Investment?</h2>
+                
+                <div class="investment-content">
+                    <div class="price-highlight">
+                        <div class="price-content">
+                            <div class="price-main">A Cup of Coffee</div>
+                            <div class="price-subtitle">If you want to contribute. Otherwise, it's free.</div>
+                        </div>
+                    </div>
+                    
+                    <p style="font-size: 1.2rem; line-height: 1.6; margin-bottom: 2rem;">
+                        <strong>We meet at a local coffee shop</strong> because we believe community shouldn't have a paywall. When guys ask "What's the cost?" we say "Buy coffee if you'd like." The real investment is showing up consistently and contributing to the brotherhood.
+                    </p>
+                    
+                    <p style="font-size: 1.1rem; font-style: italic; color: var(--orange);">
+                        *Future nonprofit structure being considered as we expand to multiple cities
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section founders" id="founders">
+        <div class="container">
+            <div class="fade-in">
+                <h2>Meet The Founders</h2>
+                <p class="section-subtitle">Two men who saw a gap and decided to fill it</p>
+                
+                <div class="founders-grid">
+                    <div class="founder-card">
+                        <!-- Note: Replace this src with your actual uploaded image path -->
+                        <img src="images/will-severns.jpg" alt="Will Severns" class="founder-image">
+                        <h3 class="founder-name">Will Severns</h3>
+                        <p class="founder-title">Co-Founder & Host</p>
+                        <p class="founder-bio">
+                            Author and co-founder of ShareYourStory.com. Experienced with C12, Praxis, and Faith Driven Entrepreneur communities. Launched the Tablesetters Podcast and believes every man deserves access to great community regardless of his budget.
+                        </p>
+                    </div>
+                    
+                    <div class="founder-card">
+                        <!-- Note: Replace this src with your actual uploaded image path -->
+                        <img src="images/brad-ellis.jpg" alt="Brad Ellis" class="founder-image">
+                        <h3 class="founder-name">Brad Ellis</h3>
+                        <p class="founder-title">Co-Founder</p>
+                        <p class="founder-bio">
+                            Business leader passionate about building authentic community among Christian entrepreneurs. Committed to creating sustainable models that serve men at every stage of their business journey.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section cta-section">
+        <div class="container">
+            <div class="fade-in">
+                <h2>Ready to Set the Table?</h2>
+                <p class="section-subtitle" style="color: white; opacity: 0.95;">
+                    Join us in Kansas City or start Tablesetters in your community
+                </p>
+                
+                <div class="cta-buttons">
+                    <a href="#" onclick="openModal('joinModal')" class="btn-cta">Join Kansas City</a>
+                    <a href="#" onclick="openModal('startModal')" class="btn-cta">Start Your City</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Join Modal -->
+    <div id="joinModal" class="form-modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal('joinModal')">&times;</span>
+            <h2 class="modal-title">Join Kansas City Tablesetters</h2>
+            <form name="join" method="POST" data-netlify="true" data-netlify-honeypot="bot-field">
+                <input type="hidden" name="bot-field" />
+                <input type="hidden" name="form-name" value="join" />
+                
+                <div class="form-group">
+                    <label for="join-name">Full Name *</label>
+                    <input type="text" id="join-name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="join-email">Email Address *</label>
+                    <input type="email" id="join-email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="join-phone">Phone Number *</label>
+                    <input type="tel" id="join-phone" name="phone" required>
+                </div>
+                <div class="form-group">
+                    <label for="join-business">Business/Entity Name *</label>
+                    <input type="text" id="join-business" name="business" required>
+                </div>
+                <div class="form-group">
+                    <label for="join-industry">Industry/Type of Business *</label>
+                    <input type="text" id="join-industry" name="industry" required>
+                </div>
+                <div class="form-group">
+                    <label for="join-stage">Business Stage *</label>
+                    <select id="join-stage" name="stage" required>
+                        <option value="">Select stage</option>
+                        <option value="startup">Startup (0-2 years)</option>
+                        <option value="growing">Growing (2-5 years)</option>
+                        <option value="established">Established (5+ years)</option>
+                        <option value="scaling">Scaling/Expanding</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="join-faith">How would you describe your faith journey?</label>
+                    <textarea id="join-faith" name="faith" rows="3" placeholder="Optional - helps us understand your background"></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="join-why">Why are you interested in joining Tablesetters? *</label>
+                    <textarea id="join-why" name="why" rows="4" required placeholder="Tell us about your goals, what you hope to contribute, and what you're looking for in a community..."></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="join-referral">How did you hear about Tablesetters?</label>
+                    <select id="join-referral" name="referral">
+                        <option value="">Select source</option>
+                        <option value="member">Current member referral</option>
+                        <option value="podcast">Tablesetters Podcast</option>
+                        <option value="website">Website/Google search</option>
+                        <option value="social">Social media</option>
+                        <option value="event">Fire night or event</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+                <button type="submit" class="submit-btn">Submit Application</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Start Modal -->
+    <div id="startModal" class="form-modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal('startModal')">&times;</span>
+            <h2 class="modal-title">Start Tablesetters in Your City</h2>
+            <form name="start" method="POST" data-netlify="true" data-netlify-honeypot="bot-field">
+                <input type="hidden" name="bot-field" />
+                <input type="hidden" name="form-name" value="start" />
+                
+                <div class="form-group">
+                    <label for="start-name">Full Name *</label>
+                    <input type="text" id="start-name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="start-email">Email Address *</label>
+                    <input type="email" id="start-email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="start-phone">Phone Number *</label>
+                    <input type="tel" id="start-phone" name="phone" required>
+                </div>
+                <div class="form-group">
+                    <label for="start-city">City/Metro Area *</label>
+                    <input type="text" id="start-city" name="city" required placeholder="e.g., Denver, CO or Dallas-Fort Worth, TX">
+                </div>
+                <div class="form-group">
+                    <label for="start-business">Your Business/Entity *</label>
+                    <input type="text" id="start-business" name="business" required>
+                </div>
+                <div class="form-group">
+                    <label for="start-experience">Leadership/Community Experience *</label>
+                    <textarea id="start-experience" name="experience" rows="4" required placeholder="Tell us about your experience leading groups, organizing events, or building communities..."></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="start-vision">Your Vision for Tablesetters in Your City *</label>
+                    <textarea id="start-vision" name="vision" rows="4" required placeholder="What would success look like? How many men do you envision? What specific needs exist in your community?"></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="start-timeline">When would you like to launch? *</label>
+                    <select id="start-timeline" name="timeline" required>
+                        <option value="">Select timeline</option>
+                        <option value="immediate">Within 30 days</option>
+                        <option value="soon">2-3 months</option>
+                        <option value="planning">3-6 months (planning phase)</option>
+                        <option value="exploring">Just exploring the possibility</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="start-network">Existing Network/Connections</label>
+                    <textarea id="start-network" name="network" rows="3" placeholder="Do you already know Christian business owners in your area? Any existing groups or churches you're connected to?"></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Submit Interest</button>
+            </form>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Tablesetters</h3>
+                    <p>Building authentic community for faith-driven entrepreneurs without the financial barriers.</p>
+                    <p style="margin-top: 1rem; font-style: italic;">"A Table and a Fire"</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Connect</h3>
+                    <p><a href="https://podcasts.apple.com/us/podcast/tablesetters/id1828774065" target="_blank">Tablesetters Podcast</a></p>
+                    <p><a href="https://www.linkedin.com/in/will-severns-59a97268/" target="_blank">Will Severns on LinkedIn</a></p>
+                    <p><a href="https://shareyourstory.com" target="_blank">ShareYourStory.com</a></p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Kansas City</h3>
+                    <p>Monthly meetings: Last Thursday</p>
+                    <p>Fire nights: Second Thursday</p>
+                    <p>Location: Local coffee shop</p>
+                    <p>Cost: Coffee if you want</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Tablesetters. Building community, one table at a time.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Modal functionality
+        function openModal(modalId) {
+            document.getElementById(modalId).classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal(modalId) {
+            document.getElementById(modalId).classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+
+        // Mobile menu toggle
+        function toggleMobileMenu() {
+            const navLinks = document.querySelector('.nav-links');
+            navLinks.style.display = navLinks.style.display === 'flex' ? 'none' : 'flex';
+        }
+
+        // Close modal when clicking outside
+        window.addEventListener('click', function(e) {
+            if (e.target.classList.contains('form-modal')) {
+                closeModal(e.target.id);
+            }
+        });
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', () => {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.style.background = 'rgba(238, 231, 215, 0.98)';
+            } else {
+                navbar.style.background = 'rgba(238, 231, 215, 0.95)';
+            }
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                if (this.getAttribute('href').startsWith('#') && this.getAttribute('href') !== '#') {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                }
+            });
+        });
+
+        // Scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Form submission handling
+        document.addEventListener('DOMContentLoaded', function() {
+            // Join form
+            const joinForm = document.querySelector('form[name="join"]');
+            if (joinForm) {
+                joinForm.addEventListener('submit', function(e) {
+                    // Let Netlify handle the submission
+                    setTimeout(() => {
+                        alert('Thank you for your interest in joining Tablesetters Kansas City! We\'ll review your application and get back to you within 48 hours to discuss next steps.');
+                        closeModal('joinModal');
+                        this.reset();
+                    }, 100);
+                });
+            }
+
+            // Start form
+            const startForm = document.querySelector('form[name="start"]');
+            if (startForm) {
+                startForm.addEventListener('submit', function(e) {
+                    // Let Netlify handle the submission
+                    setTimeout(() => {
+                        const cityName = document.getElementById('start-city').value;
+                        alert(`Thank you for your interest in starting Tablesetters in ${cityName}! Will or Brad will reach out within 48 hours to discuss the vision, process, and support we can provide. Excited to potentially expand the community!`);
+                        closeModal('startModal');
+                        this.reset();
+                    }, 100);
+                });
+            }
+        });
+
+        // Keyboard navigation for modals
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                const activeModal = document.querySelector('.form-modal.active');
+                if (activeModal) {
+                    closeModal(activeModal.id);
+                }
+            }
+        });
+
+        // Initialize animations when page loads
+        window.addEventListener('load', function() {
+            console.log('Tablesetters website loaded successfully');
+        });
+    </script>
+</body>
+</html>
